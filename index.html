@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMark - Your Personal Link Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2><span class="logo-icon">🔖</span> BookMark</h2>
+                <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-category="home">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-label">Home</span>
+                </a>
+                <div class="nav-divider"></div>
+                <div class="nav-section-title">Categories</div>
+                <a href="#" class="nav-item" data-category="Anime">
+                    <span class="nav-icon">🎌</span>
+                    <span class="nav-label">Anime</span>
+                    <span class="nav-count" data-count="Anime">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Movies">
+                    <span class="nav-icon">🎬</span>
+                    <span class="nav-label">Movies</span>
+                    <span class="nav-count" data-count="Movies">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Coding">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Coding</span>
+                    <span class="nav-count" data-count="Coding">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Games">
+                    <span class="nav-icon">🎮</span>
+                    <span class="nav-label">Games</span>
+                    <span class="nav-count" data-count="Games">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="AI">
+                    <span class="nav-icon">🤖</span>
+                    <span class="nav-label">AI</span>
+                    <span class="nav-count" data-count="AI">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Manga">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-label">Manga</span>
+                    <span class="nav-count" data-count="Manga">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Music">
+                    <span class="nav-icon">🎵</span>
+                    <span class="nav-label">Music</span>
+                    <span class="nav-count" data-count="Music">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Wallpapers">
+                    <span class="nav-icon">🖼️</span>
+                    <span class="nav-label">Wallpapers</span>
+                    <span class="nav-count" data-count="Wallpapers">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Live TV">
+                    <span class="nav-icon">📺</span>
+                    <span class="nav-label">Live TV</span>
+                    <span class="nav-count" data-count="Live TV">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="GitHub">
+                    <span class="nav-icon">🐙</span>
+                    <span class="nav-label">GitHub</span>
+                    <span class="nav-count" data-count="GitHub">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Learning Platforms">
+                    <span class="nav-icon">🎓</span>
+                    <span class="nav-label">Learning Platforms</span>
+                    <span class="nav-count" data-count="Learning Platforms">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Programming Tools">
+                    <span class="nav-icon">🛠️</span>
+                    <span class="nav-label">Programming Tools</span>
+                    <span class="nav-count" data-count="Programming Tools">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="APIs">
+                    <span class="nav-icon">🔌</span>
+                    <span class="nav-label">APIs</span>
+                    <span class="nav-count" data-count="APIs">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Simulators">
+                    <span class="nav-icon">🎛️</span>
+                    <span class="nav-label">Simulators</span>
+                    <span class="nav-count" data-count="Simulators">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Linux">
+                    <span class="nav-icon">🐧</span>
+                    <span class="nav-label">Linux</span>
+                    <span class="nav-count" data-count="Linux">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Social Media">
+                    <span class="nav-icon">📱</span>
+                    <span class="nav-label">Social Media</span>
+                    <span class="nav-count" data-count="Social Media">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Shopping">
+                    <span class="nav-icon">🛒</span>
+                    <span class="nav-label">Shopping</span>
+                    <span class="nav-count" data-count="Shopping">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Design">
+                    <span class="nav-icon">🎨</span>
+                    <span class="nav-label">Design</span>
+                    <span class="nav-count" data-count="Design">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="News">
+                    <span class="nav-icon">📰</span>
+                    <span class="nav-label">News</span>
+                    <span class="nav-count" data-count="News">0</span>
+                </a>
+                <a href="#" class="nav-item" data-category="Other">
+                    <span class="nav-icon">📌</span>
+                    <span class="nav-label">Other</span>
+                    <span class="nav-count" data-count="Other">0</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-left">
+                    <h1 id="pageTitle">Home</h1>
+                    <p class="page-subtitle" id="pageSubtitle">Add your bookmarks and organize them</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-box-compact">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="searchInput" placeholder="Search bookmarks...">
+                    </div>
+                    <button class="btn btn-primary" id="addBookmarkBtn">
+                        <span>+</span> Add Bookmark
+                    </button>
+                </div>
+            </header>
+
+            <div class="content-area">
+                <div class="stats-bar">
+                    <div class="stat">
+                        <span class="stat-value" id="totalBookmarks">0</span>
+                        <span class="stat-label">Total Bookmarks</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="totalCategories">0</span>
+                        <span class="stat-label">Categories Used</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="thisWeek">0</span>
+                        <span class="stat-label">Added This Week</span>
+                    </div>
+                </div>
+
+                <div class="view-controls">
+                    <select id="sortBy" class="filter-select">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="title">Title A-Z</option>
+                    </select>
+                </div>
+
+                <div id="bookmarksContainer" class="bookmarks-grid">
+                    <div class="empty-state" id="emptyState">
+                        <div class="empty-icon">📚</div>
+                        <h3>No bookmarks yet</h3>
+                        <p>Click "Add Bookmark" to start building your collection!</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="bookmarkModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Add New Bookmark</h2>
+                <button class="close-btn" id="closeModal">&times;</button>
+            </div>
+            <form id="bookmarkForm">
+                <div class="form-group">
+                    <label for="bookmarkUrl">URL *</label>
+                    <div class="url-input-group">
+                        <input type="url" id="bookmarkUrl" required placeholder="https://example.com">
+                        <button type="button" class="btn btn-fetch" id="fetchMetadata">
+                            <span class="magic-icon">✨</span> Auto-Fill
+                        </button>
+                    </div>
+                    <div class="loading-indicator" id="loadingIndicator">
+                        <span class="spinner"></span> Fetching metadata...
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="bookmarkTitle">Title *</label>
+                    <input type="text" id="bookmarkTitle" required placeholder="Auto-filled or enter manually">
+                </div>
+                <div class="form-group">
+                    <label for="bookmarkCategory">Category *</label>
+                    <select id="bookmarkCategory" required>
+                        <option value="">Select a category</option>
+                        <option value="Anime">🎌 Anime</option>
+                        <option value="Movies">🎬 Movies</option>
+                        <option value="Coding">💻 Coding</option>
+                        <option value="Games">🎮 Games</option>
+                        <option value="AI">🤖 AI</option>
+                        <option value="Manga">📚 Manga</option>
+                        <option value="Music">🎵 Music</option>
+                        <option value="Wallpapers">🖼️ Wallpapers</option>
+                        <option value="Live TV">📺 Live TV</option>
+                        <option value="GitHub">🐙 GitHub</option>
+                        <option value="Learning Platforms">🎓 Learning Platforms</option>
+                        <option value="Programming Tools">🛠️ Programming Tools</option>
+                        <option value="APIs">🔌 APIs</option>
+                        <option value="Simulators">🎛️ Simulators</option>
+                        <option value="Linux">🐧 Linux</option>
+                        <option value="Social Media">📱 Social Media</option>
+                        <option value="Shopping">🛒 Shopping</option>
+                        <option value="Design">🎨 Design</option>
+                        <option value="News">📰 News</option>
+                        <option value="Other">📌 Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="bookmarkTags">Tags (Optional)</label>
+                    <input type="text" id="bookmarkTags" placeholder="Auto-generated or separate with commas">
+                </div>
+                <div class="form-group">
+                    <label for="bookmarkNotes">Description (Optional)</label>
+                    <textarea id="bookmarkNotes" rows="3" placeholder="Auto-filled description or add your own notes..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="saveBtn">Save Bookmark</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
